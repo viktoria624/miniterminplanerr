@@ -1,6 +1,7 @@
 # miniterminplanerr
 
-from tkinter import*
+#from tkinter import*
+import tkinter as tk
 from datetime import datetime
 
 DatumUhrzeitHeute = datetime.now()
